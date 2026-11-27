@@ -1,5 +1,6 @@
 {
   "name": "synkopa",
+  "description": "The Synkopa DAW plugin for Claude.",
   "owner": {
     "name": "miskibin",
     "url": "https://github.com/miskibin"
