@@ -1,0 +1,13 @@
+{
+  "name": "synkopa",
+  "version": "0.1.0",
+  "description": "Make music in the Synkopa DAW with Claude: read the open project, write patterns and chords, mix, extract stems, tune vocals and render to check the result, all through Synkopa's local `synkopa` CLI with every edit as one undo step.",
+  "author": {
+    "name": "miskibin",
+    "url": "https://github.com/miskibin"
+  },
+  "homepage": "https://miskibin.github.io/synkopa/",
+  "repository": "https://github.com/miskibin/synkopa-claude-plugin",
+  "license": "AGPL-3.0-only",
+  "keywords": ["music", "daw", "audio", "synkopa", "beat", "mixing", "midi"]
+}

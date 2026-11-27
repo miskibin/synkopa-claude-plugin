@@ -1,0 +1,14 @@
+{
+  "name": "synkopa",
+  "owner": {
+    "name": "miskibin",
+    "url": "https://github.com/miskibin"
+  },
+  "plugins": [
+    {
+      "name": "synkopa",
+      "source": "./",
+      "description": "Make music in the Synkopa DAW with Claude through its local `synkopa` CLI."
+    }
+  ]
+}
